@@ -1,6 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 
-# Prevent incorrect AMPL classification of ABB RAPID files
+# Exclude ABB RAPID files from language statistics
 *.mod linguist-detectable=false
-*.mod linguist-language=Text
